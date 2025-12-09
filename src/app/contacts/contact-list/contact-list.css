@@ -1,0 +1,44 @@
+.btn-primary {
+  background-color: #5865F2 !important;
+  border-color: #5865F2 !important;
+}
+
+.btn-primary:hover {
+  background-color: #4C5FD7 !important;
+}
+
+.btn-warning {
+  background-color: #FBBF24 !important;
+  border-color: #FBBF24 !important;
+  color: #1F2937 !important;
+}
+
+.btn-warning:hover {
+  background-color: #F59E0B !important;
+}
+
+
+.btn-outline-danger {
+  border-color: #EF4444 !important;
+  color: #EF4444 !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: #EF4444 !important;
+  color: white !important;
+}
+
+.avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #3d7bfd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}

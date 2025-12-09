@@ -1,0 +1,18 @@
+.group-card {
+    background-color: #1a1b1e !important;   
+    border: 1px solid #4b4d52 !important;  
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55);
+
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.55);
+
+  transition: 0.2s ease-in-out;
+}
+
+.group-card:hover {
+  border-color: #5a5e63; 
+  box-shadow: 0 6px 16px rgba(0,0,0,0.65);
+}

@@ -1,0 +1,35 @@
+<div class="container py-4">
+
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="fw-bold">Lista de Grupos</h1>
+    <a routerLink="/groups/new" class="btn btn-primary shadow-sm">Novo Grupo</a>
+  </div>
+
+  <div *ngFor="let g of groups" class="group-card p-4 mb-3 rounded shadow-sm">
+
+    <div class="row">
+      <div class="col-md-4">
+        
+        <p class="mb-1"><strong>Nome:</strong> {{ g.name }}</p>
+      </div>
+
+      <div class="col-md-5">
+        <p class="mb-1"><strong>Descrição:</strong> {{ g.description }}</p>
+      </div>
+
+      <div class="col-md-3 text-end">
+        <a [routerLink]="['/groups/edit', g.id]" 
+           class="btn btn-warning w-100 mb-2">
+          Editar
+        </a>
+
+        <button (click)="delete(g.id)" 
+                class="btn btn-outline-danger w-100">
+          Excluir
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</div>

@@ -1,1 +1,102 @@
-/* You can add global styles to this file, and also import other style files */
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #2b2d31; 
+    color: #e4e6eb; 
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+
+.navbar {
+    background-color: #1e1f22 !important;
+    border-bottom: 1px solid #111214;
+}
+
+.navbar a, .navbar-brand {
+    color: #e4e6eb !important;
+}
+
+.navbar a:hover {
+    color: #ffffff !important;
+}
+
+
+.container {
+    margin-top: 35px;
+}
+
+.contact-card,
+.group-card,
+.card {
+    background-color: #313338 !important;
+    border: 1px solid #3a3c42 !important;
+    border-radius: 10px !important;
+}
+
+form label,
+.form-label {
+    color: #ffffff !important;
+    font-weight: 600; /* deixa mais forte */
+    font-size: 1rem; /* aumenta um pouco */
+    margin-bottom: 6px;
+}
+
+
+
+.table tbody tr:nth-child(odd) {
+    background-color: #2f3136 !important;
+}
+
+.table thead {
+    background-color: #1e1f22 !important;
+    color: #ffffff !important;
+}
+
+input, select, textarea {
+    background-color: #3a3c42 !important;
+    border: 1px solid #555 !important;
+    color: #ffffff !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #7289da !important;
+    box-shadow: 0 0 0 2px rgba(114, 137, 218, 0.4) !important;
+}
+
+.btn-primary {
+    background-color: #5865f2 !important;
+    border-color: #4752c4 !important;
+}
+
+.btn-warning {
+    background-color: #f0b232 !important;
+}
+
+.btn-danger {
+    background-color: #d83c3e !important;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1f22;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3a3c42;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5865f2;
+}

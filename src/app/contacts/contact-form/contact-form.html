@@ -1,0 +1,59 @@
+<div class="container py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="fw-bold">
+            {{ contact.id === 0 ? "Novo Contato" : "Editar Contato" }}
+        </h1>
+    </div>
+
+    <form (ngSubmit)="save()" #form="ngForm" class="card p-4 shadow-sm">
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <label class="form-label">Nome</label>
+                <input type="text" class="form-control" [(ngModel)]="contact.name" name="name" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" [(ngModel)]="contact.email" name="email" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Telefone</label>
+                <input type="text" class="form-control" name="phone" [(ngModel)]="contact.phone" maxlength="11"
+                    inputmode="numeric" placeholder="Apenas números (máx. 11)" (input)="formatPhone()">
+            </div>
+
+
+            <div class="col-md-6">
+                <label class="form-label">Endereço</label>
+                <input type="text" class="form-control" [(ngModel)]="contact.address" name="address">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Data de Nascimento</label>
+                <input type="date" class="form-control" [(ngModel)]="contact.birthday" name="birthday">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Grupo</label>
+                <select class="form-control" [(ngModel)]="contact.group.id" name="group" required>
+                    <option *ngFor="let g of groups" [value]="g.id">
+                        {{ g.name }}
+                    </option>
+                </select>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Notas</label>
+                <textarea class="form-control" rows="3" [(ngModel)]="contact.notes" name="notes"></textarea>
+            </div>
+        </div>
+
+        <div class="mt-4 text-end">
+            <button class="btn btn-primary px-4">Salvar</button>
+        </div>
+
+    </form>
+</div>

@@ -1,0 +1,34 @@
+<div class="container py-4">
+  <h1 class="fw-bold mb-4">
+    {{ group.id ? "Editar Grupo" : "Novo Grupo" }}
+  </h1>
+
+  <form (ngSubmit)="save()" #form="ngForm" class="card p-4 shadow-sm">
+
+    <div class="mb-3">
+      <label class="form-label">Nome do Grupo</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="group.name"
+        name="name"
+        required
+      />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Descrição</label>
+      <textarea
+        class="form-control"
+        rows="3"
+        [(ngModel)]="group.description"
+        name="description"
+      ></textarea>
+    </div>
+
+    <div class="text-end mt-4">
+      <button class="btn btn-primary px-4">Salvar</button>
+    </div>
+
+  </form>
+</div>
